@@ -26,7 +26,7 @@ services:
     working_dir: /usr/src/service
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.155.0@sha256:4935caa35e9a4cb387e35732e8fb22b2b5759af8d12e7043357f03837f6e8df5
+    image: otel/opentelemetry-collector-contrib:0.167.0@sha256:f563e1c93442c64c14b6922c9ec92ef611b74af509987e17014e685d64f2b8d0
     command:
       - "--config=/etc/otel-collector-config.yaml"
     depends_on:
